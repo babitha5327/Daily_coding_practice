@@ -1,0 +1,36 @@
+
+import java.util.*;
+
+class Codechef
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+
+        while(t-- > 0)
+        {
+            int h = sc.nextInt();
+            double c = sc.nextDouble();
+            int ts = sc.nextInt();
+
+            boolean a = h > 50;
+            boolean b = c < 0.7;
+            boolean d = ts > 5600;
+
+            if(a && b && d)
+                System.out.println(10);
+            else if(a && b)
+                System.out.println(9);
+            else if(b && d)
+                System.out.println(8);
+            else if(a && d)
+                System.out.println(7);
+            else if(a || b || d)
+                System.out.println(6);
+            else
+                System.out.println(5);
+        }
+    }
+}
+//https://www.codechef.com/problems/FLOW014?tab=ide&utm_source=chatgpt.com
