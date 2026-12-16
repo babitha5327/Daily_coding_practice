@@ -21,3 +21,4 @@ public class team {
         System.out.println(count);
     }
 }
+//https://codeforces.com/problemset/problem/231/A
